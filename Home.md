@@ -1,7 +1,7 @@
-# Welcome to the ASPDotNETMVCCURDOperation wiki!
+# Welcome to the ASP Dot NET MVC CURD Operation wiki!
 
 
-1.Create database and table and also write Stored Procedure.
+**1.Create database and table and also write Stored Procedure.**
 2.Create a Project and give its name(e.g. Test_Project).
 3.Create Model,BAL,DAL as a class library.
 4.Add reference of model into BAL,DAL and Project name and DAL into BAL and Project name.
